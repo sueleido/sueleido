@@ -181,6 +181,15 @@ I am a technology enthusiast and practitioner focused on **Cloud Computing**, **
   <a href="https://github.com/sueleido">
     <img src="https://img.shields.io/badge/GitHub-sueleido-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=1e293b" alt="GitHub Profile" />
   </a>
+  <a href="https://www.linkedin.com/in/sueleidochaves/">
+    <img src="https://img.shields.io/badge/LinkedIn-sueleidochaves-0d1117?style=for-the-badge&logo=linkedin&logoColor=38bdf8&labelColor=1e293b" alt="LinkedIn Profile" />
+  </a>
+  <a href="mailto:sueleidoc@gmail.com">
+    <img src="https://img.shields.io/badge/Email-sueleidoc%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=a855f7&labelColor=1e293b" alt="Email" />
+  </a>
+  <a href="https://wa.me/5584981272259">
+    <img src="https://img.shields.io/badge/Phone_%2F_WhatsApp-(84)_98127--2259-0d1117?style=for-the-badge&logo=whatsapp&logoColor=38bdf8&labelColor=1e293b" alt="Phone / WhatsApp" />
+  </a>
 </p>
 
 <div align="center">
