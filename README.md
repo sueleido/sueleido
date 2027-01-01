@@ -137,14 +137,41 @@ I am a technology enthusiast and practitioner focused on **Cloud Computing**, **
       </p>
     </td>
     <td width="50%" valign="top">
+      <h3>☸️ <a href="https://github.com/sueleido/kubernetes-sre-production-lab">kubernetes-sre-production-lab</a></h3>
+      <p><b>Category:</b> Kubernetes & SRE</p>
+      <p>Production-style Kubernetes manifests with liveness/readiness probes, HPA, PDB, NetworkPolicies, Kustomize overlays, and local <code>kind</code> cluster setup.</p>
+      <p>
+        <code>Kubernetes</code> · <code>Kustomize</code> · <code>kind</code> · <code>SRE</code>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔐 <a href="https://github.com/sueleido/github-actions-devsecops-pipeline">github-actions-devsecops-pipeline</a></h3>
+      <p><b>Category:</b> CI/CD & DevSecOps</p>
+      <p>Automated GitHub Actions pipeline with Python tests, multi-stage non-root Docker build, Trivy vulnerability scanning, and local verification runner.</p>
+      <p>
+        <code>GitHub Actions</code> · <code>Trivy</code> · <code>Docker</code> · <code>CI/CD</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/sueleido/aws-serverless-python-lab">aws-serverless-python-lab</a></h3>
+      <p><b>Category:</b> AWS Serverless & Python</p>
+      <p>Event-driven Python Lambda + SQS + DLQ + S3 pipeline running 100% locally via Floci (zero AWS cost), with migration guide for real AWS.</p>
+      <p>
+        <code>AWS Lambda</code> · <code>SQS / S3</code> · <code>Python</code> · <code>Floci</code>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>🐳 <a href="https://github.com/sueleido/dockerfile-compose-api-cadastro">Additional DevOps & Infra Labs</a></h3>
       <p><b>Category:</b> Containers & Configuration Management</p>
-      <p>Supporting hands-on repositories for containerization and automation:</p>
-      <ul>
-        <li><a href="https://github.com/sueleido/dockerfile-compose-api-cadastro">dockerfile-compose-api-cadastro</a> (Docker & Compose)</li>
-        <li><a href="https://github.com/sueleido/vagrant-ansible-common">vagrant-ansible-common</a> (Vagrant & Ansible)</li>
-        <li><a href="https://github.com/sueleido/vagrant-zabbix-server-shell">vagrant-zabbix-server-shell</a> (Zabbix & Shell)</li>
-      </ul>
+      <p>Supporting hands-on repositories for containerization and automation:
+        <a href="https://github.com/sueleido/dockerfile-compose-api-cadastro">dockerfile-compose-api-cadastro</a> (Docker & Compose) ·
+        <a href="https://github.com/sueleido/vagrant-ansible-common">vagrant-ansible-common</a> (Vagrant & Ansible) ·
+        <a href="https://github.com/sueleido/vagrant-zabbix-server-shell">vagrant-zabbix-server-shell</a> (Zabbix & Shell)
+      </p>
     </td>
   </tr>
 </table>
